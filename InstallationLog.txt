@@ -1,0 +1,14 @@
+************************************* Invoked: Wed Nov 25 18:53:12 2026
+[0] Arguments: C:\Users\balkr\AppData\Local\Temp\WinGet\MSYS2.MSYS2.20260927\msys2-x86_64-20260927.exe, install, --confirm-command, --root, C:\msys64
+[31] Operations sanity check succeeded.
+[104] Using metadata cache from "C:/Users/balkr/AppData/Local/cache\\qt-installer-framework\\d75f1c19-3379-3717-ae8d-1404b51494a9"
+[105] Found 0 cached items.
+[115] Loaded control script ":/metadata/installer-config/control_js"
+[130] TargetDirectoryInUse : Error : The directory you selected already exists and contains an installation. Choose a different target for installation.
+************************************* Invoked: Wed Nov 25 18:57:00 2026
+[0] Arguments: C:\Users\balkr\AppData\Local\Temp\WinGet\MSYS2.MSYS2.20260927\msys2-x86_64-20260927.exe, install, --confirm-command, --root, C:\msys64
+[34] Operations sanity check succeeded.
+[60] Using metadata cache from "C:/Users/balkr/AppData/Local/cache\\qt-installer-framework\\d75f1c19-3379-3717-ae8d-1404b51494a9"
+[61] Found 0 cached items.
+[73] Loaded control script ":/metadata/installer-config/control_js"
+[81] TargetDirectoryInUse : Error : The directory you selected already exists and contains an installation. Choose a different target for installation.
